@@ -25,7 +25,7 @@ export default function FounderStory() {
 
         <div className="relative rounded-2xl overflow-hidden shadow-[0_8px_32px_rgba(232,85,12,0.12)] border border-border">
           <VideoFacade
-            videoId="97ASAZ88pJg"
+            videoId="o6ClQndhnm4"
             poster="/founder-story-poster.jpg"
             title="A short film about addiction, isolation, and the power of human connection"
           />
