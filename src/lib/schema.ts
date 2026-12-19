@@ -47,17 +47,17 @@ export function founderStoryVideoSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
-    name: 'Anonymous peer-to-peer addiction support hotline',
+    name: 'Call Me Sober: The opposite of addiction isn\'t sobriety. It\'s connection.',
     description:
-      'Call Me Sober is an anonymous peer-to-peer support platform built for people struggling with addiction, cravings, relapse urges, or isolation. When someone feels close to drinking or using, they can instantly connect with another human being who understands what they’re going through. Real conversations with people who have lived experience in addiction and recovery — designed as an additional layer of support during the moments that matter most.',
+      'A peer to peer anonymous hotline that connects people on both sides of addiction.',
     thumbnailUrl: [
-      'https://i.ytimg.com/vi/97ASAZ88pJg/hqdefault.jpg',
-      'https://i.ytimg.com/vi/97ASAZ88pJg/sddefault.jpg',
+      'https://i.ytimg.com/vi/o6ClQndhnm4/hqdefault.jpg',
+      'https://i.ytimg.com/vi/o6ClQndhnm4/sddefault.jpg',
     ],
-    uploadDate: '2026-05-08T08:02:13-07:00',
-    duration: 'PT1M31S',
-    contentUrl: 'https://www.youtube.com/watch?v=97ASAZ88pJg',
-    embedUrl: 'https://www.youtube.com/embed/97ASAZ88pJg',
+    uploadDate: '2026-12-18',
+    duration: 'PT1M37S',
+    contentUrl: 'https://www.youtube.com/watch?v=o6ClQndhnm4',
+    embedUrl: 'https://www.youtube.com/embed/o6ClQndhnm4',
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,
